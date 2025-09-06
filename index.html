@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superbloom — We Build Brands That People Obsess Over.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0A; color: #E2E2E2; }
+        .gradient-text { background: linear-gradient(90deg, #A855F7, #F472B6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-fill-color: transparent; }
+        .gradient-bg { background: linear-gradient(90deg, #A855F7, #F472B6); }
+        .glassmorphism { background: rgba(10, 10, 10, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in { animation: fadeIn 1s ease-out forwards; }
+        .fade-in-delay-1 { animation-delay: 0.2s; }
+        .fade-in-delay-2 { animation-delay: 0.4s; }
+        .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .marquee-content { animation: marquee 30s linear infinite; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glassmorphism">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter">Superbloom<span class="gradient-text">.</span></a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-gray-300 hover:gradient-text transition-colors duration-300">Home</a>
+                <a href="about.html" class="text-gray-300 hover:gradient-text transition-colors duration-300">About</a>
+                <a href="services.html" class="text-gray-300 hover:gradient-text transition-colors duration-300">Services</a>
+                <a href="pricing.html" class="text-gray-300 hover:gradient-text transition-colors duration-300">Pricing</a>
+                <a href="workshops.html" class="text-gray-300 hover:gradient-text transition-colors duration-300">Workshops</a>
+                <a href="contact.html" class="gradient-text font-semibold">Contact</a>
+            </nav>
+            <a href="pricing.html" class="hidden md:block gradient-bg text-white font-semibold py-2 px-5 rounded-full hover:opacity-90 transition-opacity duration-300">Let's Talk</a>
+            <button id="mobile-menu-button" class="md:hidden text-white"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+             <a href="index.html" class="block py-2 text-gray-300 hover:gradient-text">Home</a>
+             <a href="about.html" class="block py-2 text-gray-300 hover:gradient-text">About</a>
+             <a href="services.html" class="block py-2 text-gray-300 hover:gradient-text">Services</a>
+             <a href="pricing.html" class="block py-2 text-gray-300 hover:gradient-text">Pricing</a>
+             <a href="workshops.html" class="block py-2 text-gray-300 hover:gradient-text">Workshops</a>
+             <a href="contact.html" class="block py-2 text-gray-300 hover:gradient-text">Contact</a>
+             <a href="pricing.html" class="block mt-2 gradient-bg text-white font-semibold py-2 px-5 rounded-full text-center">Let's Talk</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center text-center pt-20 relative overflow-hidden">
+            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+            <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-transparent to-[#0A0A0A] z-10"></div>
+            <div class="container mx-auto px-6 z-20">
+                <h1 class="text-5xl md:text-8xl font-black tracking-tighter fade-in">We Build Brands <br class="hidden md:block"> People <span class="gradient-text">Obsess</span> Over.</h1>
+                <p class="mt-6 text-lg md:text-xl text-gray-400 max-w-3xl mx-auto fade-in fade-in-delay-1">A full-stack creative agency for the next generation of builders. We combine design, development, and strategy to create digital experiences that demand attention.</p>
+                <div class="mt-10 fade-in fade-in-delay-2">
+                    <a href="pricing.html" class="gradient-bg text-white font-bold py-4 px-10 rounded-full text-lg hover:opacity-90 transition-opacity duration-300 transform hover:scale-105">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Marquee Section -->
+        <div class="py-12 border-y border-gray-800 overflow-hidden">
+            <div class="flex whitespace-nowrap marquee-content">
+                <div class="flex items-center text-2xl font-semibold text-gray-600">
+                    <span class="mx-8">BRANDING</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">DEVELOPMENT</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">UI/UX DESIGN</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">E-COMMERCE</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">CONTENT</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                </div>
+                <div class="flex items-center text-2xl font-semibold text-gray-600" aria-hidden="true">
+                    <span class="mx-8">BRANDING</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">DEVELOPMENT</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">UI/UX DESIGN</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">E-COMMERCE</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                    <span class="mx-8">CONTENT</span><span class="gradient-text mx-4 text-4xl">&bull;</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Featured Services Section -->
+        <section class="py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-4xl md:text-5xl font-black tracking-tighter">Our Core Services</h2>
+                    <p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto">We're a one-stop-shop for bringing ambitious ideas to life.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-[#111] p-8 rounded-2xl border border-gray-800 hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-2 reveal">
+                        <h3 class="text-2xl font-bold mb-2">UI/UX Design</h3>
+                        <p class="text-gray-400">Crafting intuitive and beautiful user experiences that captivate and convert.</p>
+                    </div>
+                    <div class="bg-[#111] p-8 rounded-2xl border border-gray-800 hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-2 reveal" style="transition-delay: 100ms;">
+                        <h3 class="text-2xl font-bold mb-2">Custom Web Development</h3>
+                        <p class="text-gray-400">Building blazingly fast, scalable, and responsive websites from the ground up.</p>
+                    </div>
+                    <div class="bg-[#111] p-8 rounded-2xl border border-gray-800 hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-2 reveal" style="transition-delay: 200ms;">
+                        <h3 class="text-2xl font-bold mb-2">E-commerce Solutions</h3>
+                        <p class="text-gray-400">Developing powerful e-commerce platforms that drive sales and customer loyalty.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-12 reveal">
+                    <a href="services.html" class="gradient-bg text-white font-semibold py-3 px-8 rounded-full hover:opacity-90 transition-opacity duration-300">Explore All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Lab Teaser Section -->
+        <section class="py-24 bg-[#111] border-y border-gray-800">
+            <div class="container mx-auto px-6 text-center reveal">
+                <h2 class="text-4xl md:text-5xl font-black tracking-tighter">The <span class="gradient-text">Superbloom</span> Lab</h2>
+                <p class="mt-4 text-lg text-gray-400 max-w-3xl mx-auto">We believe in building the next generation of creators. The Lab is our commitment to the community—a space for workshops, hackathons, and events where we build the future, together.</p>
+                <div class="mt-8"><a href="workshops.html" class="border border-purple-500 text-purple-400 font-semibold py-3 px-8 rounded-full hover:bg-purple-500 hover:text-white transition-colors duration-300">Join a Workshop</a></div>
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section class="py-24">
+            <div class="container mx-auto px-6 text-center">
+                 <div class="reveal">
+                    <h2 class="text-4xl md:text-6xl font-black tracking-tighter">Have a project?<br>Let's make it <span class="gradient-text">happen</span>.</h2>
+                    <p class="mt-6 text-lg text-gray-400 max-w-xl mx-auto">Drop us a line. We're excited to hear about your vision and help you bring it to life.</p>
+                    <div class="mt-10"><a href="mailto:hello@superbloom.agency" class="gradient-bg text-white font-bold py-4 px-10 rounded-full text-xl hover:opacity-90 transition-opacity duration-300 transform hover:scale-105 inline-block">hello@superbloom.agency</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-gray-800">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-4 md:mb-0"><p class="text-gray-400">&copy; 2025 Superbloom. All Rights Reserved.</p><p class="text-sm text-gray-600">Crafted with ❤️ in Hyderabad, India.</p></div>
+            <div class="flex space-x-6"><a href="#" class="text-gray-400 hover:text-white">Twitter</a><a href="#" class="text-gray-400 hover:text-white">LinkedIn</a><a href="#" class="text-gray-400 hover:text-white">Instagram</a></div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', () => { document.getElementById('mobile-menu').classList.toggle('hidden'); });
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } }); }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(element => { observer.observe(element); });
+    </script>
+</body>
+</html>
